@@ -6,10 +6,9 @@
 
 ## やる事リスト
 
-- [ ] `/movies`　のmodelファイルを作成
-- [ ] `/movies`　のcontrollerファイルを作成
-- [ ] `/movies`　のviewsファイルを作成
-- [ ] テーブル構造に合うシードの作成
+- [x] `/movies`　のmodelファイルを作成
+- [x] `/movies`　のcontrollerファイルを作成
+- [x] `/movies`　のviewsファイルを作成
 
 
 image部分は、`assets/images/` に用意するかDBにパスだけ入れるか問題。

@@ -74,3 +74,44 @@ erb
 ```
 
 これで行けた！！！！
+
+
+```
+-> % git commit -m "modify admin/movies files"
+execute in local
+yarn run v1.22.11
+$ techtrain-railway hook:pre-commit
+
+ ╭─────────────╮
+ │    Tests: 7 │
+ │   Passes: 7 │
+ │ Failures: 0 │
+ ╰─────────────╯
+
+ ✓ 200を返すこと
+ ✓ HTMLを返すこと
+ ✓ HTMLの中にはtableタグがあること
+ ✓ HTMLの中にはmoviesテーブルの件数と同じだけのデータがあること
+ ✓ HTMLの中にはtrue/falseが含まれないこと
+ ✓ moviesテーブルのname,year,descriptionカラムが表示されていること
+ ✓ moviesテーブル内のimage_urlが画像として表示されていること
+
+クリアおめでとうございます！次の問題に進んでください。
+Done in 5.46s.
+```
+
+
+おけい〜〜〜。
+
+ただちょっと気になるのは、
+
+>image_urlは"画像"というリンクテキストでリンク先を画像のURLにする
+
+とあるので、
+
+```
+<%= link_to "画像", movie["image_url"] %>
+```
+
+っていう実装にならないのか気になる。
+これだとちゃんと、”画像”っていう文字がリンクになってるし、リンク先は画像のURLになってる

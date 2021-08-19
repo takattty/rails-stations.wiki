@@ -18,3 +18,12 @@ docker exec -i -t conteiner_name bash
 
 docker ps
 ```
+
+## DB関連のコマンド
+
+```
+bin/rails db
+bin/rails db:create
+
+
+```

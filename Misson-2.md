@@ -10,10 +10,61 @@
 
 ## やる事
 
-- [ ] tableタグの使い方を調べる
+- [x] tableタグの使い方を調べる
 - [ ] リンクテキストでリンク先を画像のURLにする
-- [ ] ルーティング作成
-- [ ] コントローラ作成
-- [ ] 画面作成
+- [x] ルーティング作成
+- [x] コントローラ作成
+- [x] 画面作成
 
 # ログ
+
+先にルーティングから。
+`movies` で被っちゃうから、 `admin` で名前空間を作っておく。
+
+参考リンク：
+[Rails のルーティング \- Railsガイド](https://railsguides.jp/routing.html#%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%E3%81%AE%E5%90%8D%E5%89%8D%E7%A9%BA%E9%96%93%E3%81%A8%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0)
+
+今後の`admin`関係はこっちにルーティングまとめて、controllerも`admin/`に作成する。
+
+
+今回は同じモデルを使用するので、作成などのタスクはなし。多分viewsファイル触るのが多い。
+
+最初はこんな感じでテスト
+```
+controller
+movies = [{"id" => 1, "name" => "hoge", "year" => 1997, "is_showing" => 1, "description" => "hogehoge", "image_url" => "localhost:3000", "created_at" => "1008", "updated_at" => "1009" }]
+@movies = movies
+
+erb
+<table>
+  <tr>
+    <th>ID</th>
+    <th>映画タイトル</th>
+    <th>公開年</th>
+    <th>上映中か</th>
+    <th>概要</th>
+    <th>画像URL</th>
+    <th>作成日時</th>
+    <th>更新日時</th>
+    <th></th>
+  </tr>
+<% @movies.each do |movie| %>
+  <tr>
+    <td><%= movie["id"] %></td>
+    <td><%= movie["name"] %></td>
+    <td><%= movie["year"] %></td>
+    <td><%= movie["is_showing"] %></td>
+    <td><%= movie["description"] %></td>
+    <td><%= movie["image_url"] %></td>
+    <td><%= movie["created_at"] %></td>
+    <td><%= movie["updated_at"] %></td>
+  </tr>
+<% end %>
+</table>
+
+```
+
+1 = true = 上映中
+2 = false = 上映予定
+条件分岐をどこでやるかだね。表示に関する事だから、erbでやりたいな。
+

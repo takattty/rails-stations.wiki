@@ -25,5 +25,12 @@ docker ps
 bin/rails db
 bin/rails db:create
 
+```
 
+
+## railsテスト実行コマンド
+
+```
+// しっかりファイル名まで記入してあげる
+bundle exec rspec spec/
 ```

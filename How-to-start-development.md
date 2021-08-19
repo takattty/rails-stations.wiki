@@ -1,0 +1,20 @@
+# How to start development
+
+```
+docker compose build
+docker compose run --rm web bundle install
+```
+
+## webコンテナに入りたい時
+
+```
+docker compose exec サービス名 bash
+
+// サービス名確認
+docker compose ps
+
+// または
+docker exec -i -t conteiner_name bash
+
+docker ps
+```

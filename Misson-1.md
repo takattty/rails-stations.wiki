@@ -69,3 +69,31 @@ MySQL [app_development]>
 > このRailwayでは、どこのファイルに書くのかは自分で考えましょう。場合によっては、自分で作成が必要なことがあります。オーソドックスなRailsの仕様に合わせてください。
 
 これはそういう意味か。なるほど。
+
+
+一旦作ってcommitしたけど、これはテストしていないな、、、。
+```
+-> % git commit -m "done misson1"      
+execute in local
+yarn run v1.22.11
+$ techtrain-railway hook:pre-commit
+
+ ╭─────────────╮
+ │    Tests: 0 │
+ │   Passes: 0 │
+ │ Failures: 0 │
+ ╰─────────────╯
+
+
+クリアおめでとうございます！次の問題に進んでください。
+Done in 6.01s.
+```
+
+直接テスト実行
+
+```
+root@141a56da5a37:/app# bundle exec rspec spec/station01/movies_controller_spec.rb
+FFF
+```
+
+

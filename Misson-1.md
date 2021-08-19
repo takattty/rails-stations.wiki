@@ -6,26 +6,13 @@
 
 ## やる事リスト
 
-- [ ] `/movies`　のscaffoldを作成
-- [ ] moviesテーブルの設計
+- [ ] `/movies`　のmodelファイルを作成
+- [ ] `/movies`　のcontrollerファイルを作成
+- [ ] `/movies`　のviewsファイルを作成
+- [ ] テーブル構造に合うシードの作成
 
 
-### moviesテーブルの設計
-
-- id
-- title
-
-一旦これくらいかな。
-
-
-### `/movies`　のscaffoldを作成
-
-```
-bin/rails generate scaffold movie title:string
-
-```
-
-imageの部分だけど、`assets/images/` に用意するかDBにパスだけ入れるか問題。
+image部分は、`assets/images/` に用意するかDBにパスだけ入れるか問題。
 
 参考リンク：
 [【Ruby on Rails】画像は public と app/assets/images のどちらに設置すべき？ \- きゃまなかのブログ](https://techblog.kyamanak.com/entry/2017/10/13/003818)
@@ -51,3 +38,34 @@ imageの部分だけど、`assets/images/` に用意するかDBにパスだけ�
 # ログ
 
 テストも書くぞ〜〜！っと思ってたけど、準備されてるな笑
+
+なんか色々用意されてるぞ、、、。
+
+```
+MySQL [app_development]> desc movies;
++-------------+--------------+------+-----+---------+----------------+
+| Field       | Type         | Null | Key | Default | Extra          |
++-------------+--------------+------+-----+---------+----------------+
+| id          | int          | NO   | PRI | NULL    | auto_increment |
+| name        | varchar(160) | NO   | UNI | NULL    |                |
+| year        | varchar(45)  | YES  |     | NULL    |                |
+| description | text         | YES  |     | NULL    |                |
+| image_url   | varchar(150) | YES  |     | NULL    |                |
+| is_showing  | tinyint(1)   | NO   |     | NULL    |                |
+| created_at  | datetime     | NO   |     | NULL    |                |
+| updated_at  | datetime     | NO   |     | NULL    |                |
++-------------+--------------+------+-----+---------+----------------+
+8 rows in set (0.002 sec)
+
+MySQL [app_development]> select * from movies
+    -> ;
+Empty set (0.003 sec)
+
+MySQL [app_development]> 
+```
+
+モデルはない。コントローラーもない。シードもない。
+
+> このRailwayでは、どこのファイルに書くのかは自分で考えましょう。場合によっては、自分で作成が必要なことがあります。オーソドックスなRailsの仕様に合わせてください。
+
+これはそういう意味か。なるほど。

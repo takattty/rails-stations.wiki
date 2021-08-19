@@ -105,3 +105,16 @@ Finished in 0.37961 seconds (files took 2.41 seconds to load)
 3 examples, 0 failures
 ```
 
+2回目のcommitで、表示変わった
+```
+-> % git commit -m "modify movie files"
+execute in local
+yarn run v1.22.11
+$ techtrain-railway hook:pre-commit
+
+ ╭─────────────╮
+ │    Tests: 7 │
+ │   Passes: 5 │
+ │ Failures: 2 │
+ ╰─────────────╯
+```

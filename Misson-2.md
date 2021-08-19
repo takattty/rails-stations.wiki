@@ -11,7 +11,7 @@
 ## やる事
 
 - [x] tableタグの使い方を調べる
-- [ ] リンクテキストでリンク先を画像のURLにする
+- [x] リンクテキストでリンク先を画像のURLにする
 - [x] ルーティング作成
 - [x] コントローラ作成
 - [x] 画面作成
@@ -53,9 +53,9 @@ erb
     <td><%= movie["id"] %></td>
     <td><%= movie["name"] %></td>
     <td><%= movie["year"] %></td>
-    <td><%= movie["is_showing"] %></td>
+    <td><%= movie["is_showing"] == 1 ? "上映中" : "上映予定" %></td>
     <td><%= movie["description"] %></td>
-    <td><%= movie["image_url"] %></td>
+    <td><%= link_to "画像", movie["image_url"] %></td>
     <td><%= movie["created_at"] %></td>
     <td><%= movie["updated_at"] %></td>
   </tr>

@@ -96,4 +96,13 @@ root@141a56da5a37:/app# bundle exec rspec spec/station01/movies_controller_spec.
 FFF
 ```
 
+出来た
+
+```
+root@141a56da5a37:/app# bundle exec rspec spec/station01/movies_controller_spec.rb
+...
+
+Finished in 0.37961 seconds (files took 2.41 seconds to load)
+3 examples, 0 failures
+```
 

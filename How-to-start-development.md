@@ -3,6 +3,8 @@
 ```
 docker compose build
 docker compose run --rm web bundle install
+docker compose up -d
+docker compose exec web yarn install 
 ```
 
 ## webコンテナに入りたい時
